@@ -1,0 +1,8 @@
+include README.md
+include LICENSE
+include requirements.txt
+include requirements-dev.txt
+recursive-include langchain_anakin *.py
+recursive-include langchain_anakin py.typed
+recursive-include examples *.py
+recursive-include examples *.md
